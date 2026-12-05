@@ -1,0 +1,12 @@
+# Artha
+
+> Ecommerce search infrastructure that turns messy shopper language into ranked catalog products, then shows merchandisers the vocabulary gap.
+
+- /product — how the meaning layer works
+- /try — guest search, no account
+- /docs — v1 API
+- /blog — search notes for PMs and merchandisers
+- /ghar — demo storefront
+- /pricing — credits
+
+Artha is a meaning layer, not a shopping chatbot and not an Algolia replacement. Engine in code: Khoj.
